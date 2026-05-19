@@ -38,9 +38,7 @@ libraryapi
 
 1. Install Java JDK, Eclipse STS, and Postman.
 
-2. Download project ZIP from GitHub repository:
-
-[Library Management REST API Repository](https://github.com/ysaicharanreddy1/Library-Management-REST-API?utm_source=chatgpt.com)
+2. Download project ZIP from GitHub repository.
 
 3. Extract the ZIP file.
 
