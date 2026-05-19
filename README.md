@@ -85,15 +85,12 @@ http://localhost:8080/books
 
 ---
 
-# Conclusion
-
-This project demonstrates a simple RESTful API using Spring Boot and Java for performing CRUD operations in a Library Management System.
-
----
 <img width="1362" height="723" alt="image" src="https://github.com/user-attachments/assets/15346c2f-a652-415c-a45a-bf0d42f0213d" />
 
 ---
+
 <img width="1365" height="719" alt="image" src="https://github.com/user-attachments/assets/507ddf55-8acb-407f-84b3-616583b65c88" />
 
 ---
+
 <img width="1280" height="629" alt="image" src="https://github.com/user-attachments/assets/df3693ef-0958-41a6-87cc-92ddc53db148" />
