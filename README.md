@@ -34,6 +34,12 @@ libraryapi
 
 ---
 
+This project was developed as part of:
+
+**CODTECH Internship Task-2 — RESTFUL API DEVELOPMENT**
+
+---
+
 # How to Run This Project
 
 1. Install Java JDK, Eclipse STS, and Postman.
